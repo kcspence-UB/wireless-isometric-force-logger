@@ -42,7 +42,6 @@ The load cell must satisfy the following system design objectives:
 ### Candidate C — Keli DEFY-2000
 - Higher rated output of 3 mV/V.
 - Adequate nominal capacity headroom for further evaluation.
-- Eye bolts included, reducing potential hardware costs.
 - Excitation voltage compatibility, repeatability and accuracy variant require verification.
 
 ## 4. Preliminary Selection
