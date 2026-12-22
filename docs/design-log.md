@@ -52,3 +52,29 @@ A preliminary sampling frequency of 80 Hz corresponds to a sampling interval of 
 3. Evaluate sensor error contributions.
 4. Calculate expected electrical output at minimum and maximum applied force.
 5. Determine signal acquisition requirements.
+
+## 2026-12-21 — Load Cell Evaluation
+
+### Progress
+- Compared three S-type load cell candidates.
+- Identified the Keli DEFY-2000 as the preliminary
+  preferred candidate.
+- Established a low-voltage excitation design objective
+  of 5 V or less.
+
+### Outstanding Technical Questions
+- Minimum supported excitation voltage.
+- Exact nonlinearity specification.
+- Repeatability error.
+- Zero balance tolerance.
+- Availability of calibration documentation.
+- Cable modification limitations.
+- Mechanical mounting requirements.
+
+### Action Taken
+Contacted the manufacturer requesting additional
+technical specifications.
+
+### Status
+Awaiting manufacturer response. Final sensor selection
+and ADC compatibility evaluation remain pending.
